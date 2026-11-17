@@ -8,7 +8,7 @@
 
 ## About
 
-I'm a **Computer Science student at the University of Information Technology (UIT), VNU-HCM**, interested in building dependable backend systems and applying machine learning to practical problems. My current direction is **AI Engineering**, with a growing focus on LLM-powered and agentic systems.
+I'm a **Computer Science student at the University of Information Technology (UIT), VNU-HCM**, interested in building reliable backend systems, working with data-intensive applications, and applying machine learning to practical problems. My current direction is **AI Engineering**, with a focus on backend development, LLM-powered applications, and agentic systems.
 
 <p align="center">
   <img src="assets/research-snapshot.svg" alt="Academic foundation, engineering direction, research interests, and selected projects: Music Tracking, BREATHE, and Gemma-Loop" width="100%" />
@@ -20,10 +20,10 @@ I'm a **Computer Science student at the University of Information Technology (UI
   <tr>
     <td width="50%" valign="top">
       <h3>Backend Engineering</h3>
-      Building the application and data layer that makes software and AI features usable and dependable.
+      Building reliable APIs and data workflows that support practical applications and AI features.
       <ul>
-        <li>REST API design and integration</li>
-        <li>Data processing and typed API contracts</li>
+        <li>REST API design and service integration</li>
+        <li>Data ingestion, processing, and typed API contracts</li>
         <li>Database queries and background task workflows</li>
       </ul>
     </td>
@@ -87,13 +87,14 @@ I'm a **Computer Science student at the University of Information Technology (UI
   <tr>
     <td colspan="2" valign="top">
       <h3>Gemma-Loop – Budget-Aware Agentic Program Repair</h3>
-      A research project studying feedback, fused diagnosis, and episodic reflection for automated program repair under constrained inference budgets.
+      An empirical study of LLM-based automated program repair with Gemma 4 12B, examining execution feedback, fused diagnosis, and episodic reflection under constrained inference budgets.
       <p><strong>Research focus</strong></p>
       <ul>
-        <li>LLM-based automated program repair</li>
-        <li>Execution feedback and agent workflows</li>
-        <li>Inference-budget-aware experimental evaluation</li>
+        <li>Compared progressive repair strategies on program-fixing benchmarks</li>
+        <li>Analyzed repair effectiveness alongside token usage and latency</li>
+        <li>Studied the contribution and cost of diagnosis and episodic reflection</li>
       </ul>
+      <p><strong>Research write-up:</strong> <a href="https://doi.org/10.34740/kaggle/w/116237">Kaggle Writeup (DOI: 10.34740/kaggle/w/116237)</a></p>
     </td>
   </tr>
 </table>
@@ -106,12 +107,13 @@ I'm a **Computer Science student at the University of Information Technology (UI
 
 ## Tech Stack
 
-- **Languages:** Python, TypeScript
-- **Backend:** Django, Django REST Framework, FastAPI, Pydantic, Celery
-- **Frontend:** React, Next.js, Recharts, Web Audio API
-- **Data & Scientific Computing:** NumPy, Pandas, xarray, SciPy, NetCDF-4
-- **AI / ML:** PyTorch, Hugging Face Transformers, bitsandbytes, scikit-learn, librosa
-- **Retrieval:** ChromaDB, BM25-based search, rank fusion
+- **Primary Language:** Python
+- **Backend & APIs:** Django, Django REST Framework, FastAPI, Pydantic, Celery
+- **Data Engineering & Scientific Computing:** NumPy, Pandas, xarray, SciPy, NetCDF-4
+- **AI / ML & Inference:** PyTorch, Hugging Face Transformers, bitsandbytes, scikit-learn, librosa
+- **Agentic AI & Retrieval:** LLM API integration (Groq, Gemini), function/tool calling, ReAct workflows, ChromaDB, BM25-based retrieval, Reciprocal Rank Fusion
+- **Application Integration:** TypeScript and Next.js for typed API contracts and project-level frontend/backend integration
+- **Developer Tools:** Git, GitHub, Docker
 
 ## The Lost Lobster
 
